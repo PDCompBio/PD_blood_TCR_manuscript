@@ -1,0 +1,2 @@
+1. RNA analysis contains R scripts for differential gene expression  and pathway analyses of human datasets, primarily corresponding to Figure 3.
+2. TCR analysis contains R scripts for TCR diversity analysis, GLIPH2, OLGA, and TCR feature analyses, corresponding to Figures 1 and 5.
